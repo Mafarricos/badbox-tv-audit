@@ -3,7 +3,7 @@
   "build_date": "2026-11-28",
   "apk": {
     "file_name": "xcpe-scanner-tv.apk",
-    "sha256": "21ef58c7096e7f81179181a8fb1be250f884410f8e69e0efe1e3939e7030fb7c"
+    "sha256": "3eb977932c1de649f20c4b650e20972615590f7d0767db3421e049a3a5a0e015"
   },
   "signing_certificate": {
     "distinguished_name": "CN=BadBox Scanner, OU=Security Research, O=Mafarricos, C=PT",
